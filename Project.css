@@ -1,0 +1,15 @@
+.footer {
+    font-size: 25px;
+
+}
+
+.card {
+    font-size: 60px;
+    background-image: url("tvl-he.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    padding: 20px;
+
+}
